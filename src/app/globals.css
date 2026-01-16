@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #050510;
+  --foreground: #FFFFFF;
+
+  /* V2 Brand Colors */
+  --squido-bg: #050510;
+  --squido-card: #0F0F18;
+  --squido-prime: #5E5CE6;
+  --squido-pink: #FF2D55;
+  --squido-cyan: #06B6D4;
+  --squido-black: #0A0A0A;
+  /* Premium Black */
+}
+
+html {
+  background: var(--background);
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+  /* 平滑滚动 */
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar for Webkit */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* 
+   * Squido AI Design System Utilities
+   */
+
+  /* 高级毛玻璃面板 */
+  .glass-panel {
+    @apply bg-squido-900/40 backdrop-blur-xl border border-white/10 shadow-glass;
+  }
+
+  .glass-panel-hover {
+    @apply hover:bg-squido-900/60 hover:border-white/20 transition-all duration-300;
+  }
+
+  /* 强力发光毛玻璃 (用于高亮区域) */
+  .glass-glow {
+    @apply bg-squido-900/60 backdrop-blur-xl border border-squido-prime/30 shadow-glow-sm;
+  }
+
+  /* 品牌文字渐变 */
+  .text-gradient-squido {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-squido-prime via-squido-cyan to-squido-prime bg-[length:200%_auto] animate-gradient;
+  }
+
+  /* 容器居中 */
+  .container-width {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Marquee Fade Mask */
+  .mask-gradient-x {
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  }
+
+  /* Shine Animation */
+  .animate-shine {
+    animation: shine 3s infinite;
+  }
+}
+
+@keyframes shine {
+  from {
+    left: -100%;
+  }
+
+  to {
+    left: 100%;
+  }
+}
+
+/* 背景动态光斑 - 可以在 layout 中作为背景使用 */
+.bg-ambient-glow {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;
+  top: 0;
+  left: 0;
+}
+
+.glow-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.4;
+  animation: blob 10s infinite;
+}
+
+.glow-blob-1 {
+  @apply bg-squido-prime;
+  top: 0;
+  left: -10%;
+  width: 50vw;
+  height: 50vw;
+  animation-delay: 0s;
+}
+
+.glow-blob-2 {
+  @apply bg-squido-cyan;
+  bottom: -20%;
+  right: -10%;
+  width: 40vw;
+  height: 40vw;
+  animation-delay: 2s;
+}
+
+.glow-blob-3 {
+  @apply bg-squido-pink;
+  top: 40%;
+  left: 40%;
+  width: 30vw;
+  height: 30vw;
+  animation-delay: 4s;
+  opacity: 0.2;
+}

@@ -1,0 +1,385 @@
+{
+  "header": {
+    "home": "Home",
+    "features": "Features",
+    "resource": "Resource",
+    "showcase": "Showcase",
+    "history": "History",
+    "pricing": "Pricing",
+    "prompts": "Prompts"
+  },
+  "footer": {
+    "description": "Squido AI transforms your creative text into stunning video content with the most advanced multi-model AI technology. Experience the power of Squido AI - making video creation simple yet powerful.",
+    "product": "Product",
+    "features": "Features",
+    "pricing": "Pricing",
+    "support": "Support",
+    "helpCenter": "Help Center",
+    "contactUs": "Contact Us",
+    "customerSupport": "Customer Support",
+    "customerSupportModalTitle": "Customer Support",
+    "customerSupportModalDesc": "Please contact us via email:",
+    "customerSupportModalClose": "Close",
+    "billing": "Billing",
+    "billingModalTitle": "Billing",
+    "billingModalDesc": "To update or cancel your subscription, please contact us at:",
+    "billingModalNote": "We will process your request within 24 hours.",
+    "billingModalClose": "Close",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "refundPolicy": "Refund Policy",
+    "mediaPartner": "Media Partner",
+    "friends": "Friends",
+    "copyright": "© 2026 Squido AI. All rights reserved."
+  },
+  "showcase": {
+    "title": "Video Showcase",
+    "description": "Discover our growing collection of AI-generated videos. Each creation showcases the incredible capabilities of Squido AI in transforming creative visions into stunning visual content. From cinematic scenes to artistic expressions, explore the future of video creation.",
+    "metaTitle": "Video Showcase - Squido AI",
+    "metaDescription": "Explore our collection of stunning AI-generated videos created with Squido AI. Discover what's possible with cutting-edge AI video generation technology."
+  },
+  "history": {
+    "title": "Generation History",
+    "description": "View all your AI-generated videos in one place",
+    "empty": "No generation records yet",
+    "emptyDesc": "Start creating your first video with Squido AI",
+    "createNow": "Create Video Now",
+    "download": "Download",
+    "loading": "Loading...",
+    "noPrompt": "No prompt",
+    "metaTitle": "Generation History - Squido AI",
+    "metaDescription": "View and download all your AI-generated videos created with Squido AI.",
+    "upgradeTitle": "Unlock Generation History",
+    "upgradeDesc": "Upgrade to membership to access your video generation history",
+    "upgradeFeatures": "Premium Features",
+    "feature1": "View all generation history",
+    "feature2": "No queue - instant generation",
+    "feature3": "1080p HD quality",
+    "feature4": "No watermark",
+    "upgradeButton": "Upgrade Now",
+    "backHome": "Back to Home",
+    "status": {
+      "processing": "Generating...",
+      "processingBadge": "Processing",
+      "failed": "Generation Failed",
+      "failedBadge": "Failed",
+      "failedDesc": "Generation failed, credits not deducted",
+      "unknown": "Unknown Status",
+      "unknownBadge": "Unknown"
+    }
+  },
+  "home": {
+    "metaTitle": "Squido AI - The Ultimate Multi-Model AI Creative Studio",
+    "metaDescription": "Create stunning videos and images with Squido AI. Access top-tier models like Sora 2, Kling, and Flux in one deep-tech platform.",
+    "disclaimer": {
+      "text": "Squido.AI is an independent multi-model platform and is not affiliated with OpenAI or any specific model provider.",
+      "link": "Latest Updates →"
+    },
+    "hero": {
+      "badge1": "✨ Multi-Model AI Creative Studio",
+      "badge2": "🎁 1 Free Video Daily",
+      "title": "Unleash the Depth of Your Imagination",
+      "description": "Squido AI brings together the world's most powerful AI models. Create breathtaking videos and images with Sora 2, Kling, and Flux - all in one immersive, bioluminescent workspace.",
+      "cta1": "Start Creating Free"
+    },
+    "gallery": {
+      "title": "Squido AI Gallery",
+      "description": "Explore stunning creations from our community. From cinematic landscapes to abstract art, Squido AI showcases what's possible when you combine human creativity with the world's best AI models."
+    },
+    "whatIsSora": {
+      "title": "Why Choose Squido AI?",
+      "paragraph1": "is more than just a tool; it's a creative ecosystem. We integrate leading AI models like Sora 2, Kling, and Flux into a unified, fluid interface. Squido AI empowers creators to switch between models effortlessly.",
+      "paragraph2": "Unlike single-model tools, Squido AI adapts to your needs. Whether you need the physics simulation of Sora, the artistic flair of Flux, or the motion control of Kling, our platform provides the right tool for every vision.",
+      "paragraph3": "Built with a 'Deep Bioluminescence' aesthetic, Squido AI offers an immersive environment that inspires creativity. Our enterprise-grade infrastructure ensures fast generation, 4K support, and secure asset management.",
+      "feature1Title": "Multi-Model Matrix",
+      "feature1Desc": "Access Sora 2, Kling, Flux, and more in one subscription",
+      "feature2Title": "Unified Workflow",
+      "feature2Desc": "Seamlessly switch between video and image generation",
+      "feature3Title": "Deep Tech Design",
+      "feature3Desc": "A distraction-free, immersive dark mode interface"
+    },
+    "features": {
+      "title": "Powerful Features of Squido AI",
+      "description": "Discover why Squido AI is the preferred choice for professional creators. Experience the cutting-edge capabilities that make us the most advanced AI aggregation platform.",
+      "feature1Title": "All Models, One Place",
+      "feature1Desc": "Stop paying for multiple subscriptions. Squido AI gives you access to the best video and image models in a single platform.",
+      "feature2Title": "Rapid Generation",
+      "feature2Desc": "Get your videos in minutes with our optimized AI pipeline. Create content at the speed of thought without compromising on quality.",
+      "feature3Title": "Enterprise Security",
+      "feature3Desc": "Your content is protected with enterprise-grade security. All videos and data are encrypted and stored securely with full privacy controls.",
+      "feature4Title": "Multiple Formats",
+      "feature4Desc": "Export videos in various formats and resolutions. From social media clips to 4K cinematic content, Squido AI adapts to your needs.",
+      "feature5Title": "Smart Understanding",
+      "feature5Desc": "Advanced natural language processing ensures Squido AI comprehends complex prompts and delivers exactly what you envision.",
+      "feature6Title": "Unlimited Creativity",
+      "feature6Desc": "No creative limits. Generate everything from realistic scenes to fantastical worlds. Your imagination is the only boundary."
+    },
+    "howItWorks": {
+      "title": "How Squido AI Works",
+      "subtitle": "Create professional content in three simple steps",
+      "step1Title": "Select Your Model",
+      "step1Desc": "Choose the perfect AI engine for your task - Sora for realism, Flux for art, or Kling for motion.",
+      "step2Title": "Describe Your Vision",
+      "step2Desc": "Type your prompt in our Deep Input field. Be as detailed or as simple as you like.",
+      "step3Title": "Generate & Refine",
+      "step3Desc": "Watch as Squido AI brings your idea to life. Download, upscale, or regenerate with a click."
+    },
+    "useCases": {
+      "title": "Squido AI for Every Creator",
+      "subtitle": "Versatile applications across industries and creative fields",
+      "case1Title": "Content Creators",
+      "case1Desc": "Generate engaging video content for YouTube, TikTok, and social media platforms effortlessly.",
+      "case2Title": "Marketers",
+      "case2Desc": "Create compelling advertising videos and promotional content that captures audience attention.",
+      "case3Title": "Educators",
+      "case3Desc": "Produce educational videos and visual learning materials to enhance student engagement and understanding.",
+      "case4Title": "Artists",
+      "case4Desc": "Bring artistic visions to life with AI-generated video art and creative visual storytelling."
+    },
+    "cta": {
+      "title": "Ready to Dive Deep?",
+      "description": "Join thousands of creators worldwide who trust Squido AI for their creative needs. Start your journey today - no credit card required.",
+      "button1": "Get Started Free",
+      "button2": "View Pricing"
+    }
+  },
+  "pricing": {
+    "title": "Squido AI Pricing Plans",
+    "subtitle": "Flexible plans for every creator. Start free, upgrade anytime.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "savePercent": "Save 33%",
+    "perMonth": "/month",
+    "billedAnnually": "billed annually",
+    "mostPopular": "Most Popular",
+    "getStarted": "Get Started",
+    "choosePlan": "Choose Plan",
+    "plans": {
+      "basic": {
+        "name": "Basic",
+        "creditsMonthly": "1000 credits per month",
+        "creditsYearly": "12,000 credits yearly (~1200 videos)",
+        "features": [
+          "No queue - instant generation",
+          "Private generation",
+          "1000 credits per month (~100 videos)",
+          "1080p video generation",
+          "15-25 seconds videos",
+          "Watermark-free videos",
+          "Commercial license",
+          "Cloud history storage",
+          "Generate 2 videos simultaneously",
+          "Premium Prompt templates (10)",
+          "Basic creation statistics",
+          "Customer support",
+          "Future new AI models access",
+          "Early access to new features"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "creditsMonthly": "2000 credits per month",
+        "creditsYearly": "24,000 credits yearly (~2400 videos)",
+        "features": [
+          "No queue - instant generation",
+          "Private generation",
+          "2000 credits per month (~200 videos)",
+          "1080p video generation",
+          "Priority processing",
+          "Watermark-free videos",
+          "15-25 seconds videos",
+          "Commercial license",
+          "Generate 3 videos simultaneously",
+          "Premium Prompt templates (50)",
+          "Prompt limit 1000 words",
+          "Advanced history filtering",
+          "Detailed analytics dashboard",
+          "Complete tutorial library access",
+          "Priority customer support",
+          "Beta features early access"
+        ]
+      },
+      "pro": {
+        "name": "Pro",
+        "creditsMonthly": "5000 credits per month",
+        "creditsYearly": "60,000 credits yearly (~6000 videos)",
+        "features": [
+          "No queue - instant generation",
+          "Private generation",
+          "5000 credits per month (~500 videos)",
+          "1080p video generation",
+          "Fastest processing speed",
+          "Watermark-free videos",
+          "15-25 seconds videos",
+          "Commercial license",
+          "Dedicated customer support",
+          "Generate 5 videos simultaneously",
+          "Premium Prompt templates (unlimited)",
+          "Prompt limit 2000 words",
+          "Full-text history search",
+          "Complete creation analytics",
+          "Exclusive Studio badge",
+          "Highest priority for new models",
+          "All future features free upgrade"
+        ]
+      }
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "description": "Start creating amazing videos with Squido AI today",
+      "button": "Start Free Trial"
+    }
+  },
+  "resource": {
+    "title": "Resource Center",
+    "subtitle": "Discover blogs, tutorials, and guides to help you master AI video generation with Squido AI",
+    "metaTitle": "Resource Center - Squido AI",
+    "metaDescription": "Explore blogs, tutorials, guides, and best practices for creating stunning AI-generated videos with Squido AI.",
+    "filter": {
+      "all": "All",
+      "blog": "Blog",
+      "tutorial": "Tutorials",
+      "guide": "Best Practices",
+      "video": "Video Guides"
+    },
+    "empty": {
+      "noResources": "No Resources Yet",
+      "comingSoon": "Coming Soon",
+      "description": "We're working hard to bring you valuable content. Check back soon for",
+      "descriptionAll": "blogs, tutorials, guides, and more",
+      "cta": "Start Creating Videos"
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions about Squido AI",
+    "subtitle": "Everything you need to know about creating content with Squido AI",
+    "q1": {
+      "question": "What video resolutions does Squido AI support?",
+      "answer": "Squido AI offers multiple resolutions depending on the selected model: from standard 720p for fast creation up to 4K. Pro subscribers get access to the highest definition outputs suitable for commercial content."
+    },
+    "q2": {
+      "question": "How long can my Squido AI videos be?",
+      "answer": "Video duration varies by model. Sora 2 and Kling offer options from 5s to 15s+ for complex narratives. Extended durations are available as premium features for Pro users."
+    },
+    "q3": {
+      "question": "What aspect ratios does Squido AI offer?",
+      "answer": "Squido AI supports all standard ratios including 16:9, 9:16, 1:1, and 4:3. Whether for YouTube, TikTok, or Instagram, we have the right format for you."
+    },
+    "q4": {
+      "question": "How long does generation take?",
+      "answer": "Standard generation takes 1-2 minutes. Pro users enjoy priority processing. Some advanced high-fidelity models may take longer to render perfect details."
+    },
+    "q5": {
+      "question": "How does the credit system work?",
+      "answer": "Squido AI uses a unified credit system valid across all models. Video generation typically costs 10-20 credits, while image generation costs 1-2 credits. Credits give you flexible control over your budget."
+    },
+    "q6": {
+      "question": "Can I upload my own images?",
+      "answer": "Yes! Use our Image-to-Video models to animate your static images. We also support style references for image generation."
+    },
+    "q7": {
+      "question": "What are watermark-free generations?",
+      "answer": "Free generations may include a discreet watermark. Subscribers can disable watermarks entirely for professional, white-label usage."
+    },
+    "q8": {
+      "question": "Can I use generated content commercially?",
+      "answer": "Absolutely! All content generated with a paid subscription (watermark-free) is yours to use commercially for advertising, marketing, or resale."
+    },
+    "q9": {
+      "question": "What makes Squido AI different?",
+      "answer": "Squido AI is the only platform that aggregates the world's top AI models (Sora, Kling, Flux) into one seamless 'Deep Bioluminescence' interface. We offer the best of all worlds without the need for multiple subscriptions."
+    }
+  },
+  "generator": {
+    "textToVideo": "Text to Video",
+    "imageToVideo": "Image to Video",
+    "optional": "Optional",
+    "uploadImage": "Upload Image Reference",
+    "dropImage": "Drop image here",
+    "noRealPerson": "No real person images allowed. Use authorized portrait library instead.",
+    "selectPortrait": "Select from Portrait Library",
+    "clearSelection": "Clear Selection",
+    "portraitSelected": "✓ Portrait selected:",
+    "prompt": "Prompt",
+    "randomPrompt": "Random Prompt",
+    "promptPlaceholder": "Describe your vision in detail... e.g., 'A bioluminescent jellyfish floating in a cybernetic ocean'",
+    "words": "words",
+    "model": "Model",
+    "duration": "Duration",
+    "ratio": "Ratio",
+    "resolution": "Resolution",
+    "generate": "Generate",
+    "generating": "Creating Magic...",
+    "tryPro": "Unlock Studio Mode",
+    "compareModels": "Compare Models",
+    "modelComparison": {
+      "title": "Model Capabilities",
+      "sora2": {
+        "name": "Standard",
+        "desc": "Fast & Efficient",
+        "duration": "Short Clips",
+        "quality": "Standard HD",
+        "queue": "Standard Queue"
+      },
+      "sora2Pro": {
+        "name": "Expert",
+        "desc": "Maximum Fidelity",
+        "duration": "Extended Clips",
+        "quality": "Ultra HD 4K",
+        "queue": "Priority Access"
+      },
+      "close": "Close"
+    },
+    "creatingVideo": "Synthesizing your vision...",
+    "timeEstimate1to2": "Generation usually takes 1-2 minutes. You can check status in History.",
+    "timeEstimate25to30": "High-fidelity rendering may take longer. Feel free to browse the gallery while you wait.",
+    "videoReady": "Creation complete!",
+    "download": "Download",
+    "createAnother": "Create Another",
+    "readyToCreate": "Ready to Dive Deep?",
+    "readyToCreateDesc": "Configure your parameters and unleash your imagination.",
+    "uploadFailed": "Upload failed, please try again.",
+    "unsupportedImage": {
+      "title": "Unsupported Format",
+      "message": "We support JPG, PNG, and WebP.",
+      "button": "Got it"
+    },
+    "upgradeForNoWatermark": "Upgrade for watermark-free export",
+    "upgradeNow": "Upgrade Now",
+    "queueing": "In Queue...",
+    "queuePosition": "creators ahead",
+    "queueEstimate": "Est. wait:",
+    "queueMinutes": "mins",
+    "queueModalTitle": "Skip the Queue",
+    "queueModalDesc": "High traffic detected.",
+    "queueModalUpgrade": "Get Priority Access",
+    "queueModalButton": "Upgrade Now",
+    "queueModalContinue": "Wait",
+    "queueModalFeatures": "Priority Access + 4K + No Watermark",
+    "skipQueue": "Skip Queue",
+    "displayPublic": "Public Gallery",
+    "private": "Private Mode",
+    "publicHint": "Free generations are public",
+    "privateHint": "Your creation is private"
+  },
+  "prompts": {
+    "metaTitle": "Prompt Library - Squido AI",
+    "metaDescription": "Browse curated prompts for Squido AI and share your own to inspire the community.",
+    "title": "Prompt Library",
+    "subtitle": "Discover high-performing prompts crafted by our creative community.",
+    "submit": {
+      "title": "Share a Prompt",
+      "description": "Drop your favorite setup and we will review it before adding it to the board.",
+      "placeholder": "Write your prompt here...",
+      "namePlaceholder": "Optional title or handle",
+      "button": "Submit Prompt",
+      "success": "Thanks! We'll review your prompt and showcase it soon.",
+      "error": "Please add a prompt before submitting."
+    },
+    "library": {
+      "title": "Community Prompts",
+      "copy": "Copy",
+      "copied": "Copied!"
+    }
+  }
+}
